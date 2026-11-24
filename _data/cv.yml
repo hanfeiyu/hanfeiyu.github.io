@@ -120,6 +120,13 @@ cv:
         github_stars: Human-Agent-Society/reef
         summary: Infrastructure for continually self-improving agents
 
+      - name: Unipool
+        url: https://github.com/Azure/AzurePublicDataset/blob/master/AzurePodDataset2026.md
+        summary: Efficient management of pre-provisioned resources for container platforms
+        highlights:
+          - Developed at Microsoft Azure Research (ACM ATC'26)
+          - Released Azure Kubernetes Service (AKS) traces
+
     # Volunteer:
     #   - company: People's Climate March
     #     position: Lead Organizer
