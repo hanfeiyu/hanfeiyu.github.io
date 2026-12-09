@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-**\[Service\]**  Serve on the Program Committee for [HiPC'26](https://hipc.org/)
+**\[Service\]** Serve on the Program Committee for [HiPC ’26](https://hipc.org/)

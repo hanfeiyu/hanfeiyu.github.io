@@ -104,7 +104,7 @@ cv:
         end_date: Aug 2024
         highlights:
           - Characterized production workloads of Azure container platforms
-          - "Developed [**Unipool**](https://dl.acm.org/doi/10.1145/3828523.3857110), a system for efficiently managing pre-provisioned resources on container platforms ([ACM ATC'26](https://atc.sigops.org/2026/index.html))"
+          - "Developed [**Unipool**](https://dl.acm.org/doi/10.1145/3828523.3857110), a system for efficiently managing pre-provisioned resources on container platforms ([ACM ATC ’26](https://atc.sigops.org/2026/index.html))"
 
       - company: '<a href="https://www.intel.com/" target="_blank">Intel</a>, Shanghai, China'
         position: Software Developer Intern at UEFI-BIOS Development Group
@@ -124,7 +124,7 @@ cv:
         url: https://github.com/Azure/AzurePublicDataset/blob/master/AzurePodDataset2026.md
         summary: Efficient management of pre-provisioned resources for container platforms
         highlights:
-          - Developed at Microsoft Azure Research (ACM ATC'26)
+          - Developed at Microsoft Azure Research (ACM ATC ’26)
           - Released Azure Kubernetes Service (AKS) traces
 
     # Volunteer:
@@ -147,14 +147,14 @@ cv:
         # url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
         # summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
 
-      - title: '<a href="/assets/pdf/socc24-best-paper.pdf" target="_blank">ACM SoCC’24 Best Paper Award</a>'
+      - title: '<a href="/assets/pdf/socc24-best-paper.pdf" target="_blank">ACM SoCC ’24 Best Paper Award</a>'
         # authors:
         #   - "German Physical Society"
         date: 2024
         # awarder: ACM Symposium on Cloud Computing (SoCC)
         # summary: Awarded for outstanding scientific achievement
 
-      - title: '<a href="https://sc24.conference-program.com/presentation/?id=pap594&sess=sess392" target="_blank">ACM/IEEE SC’24 Best Student Paper Finalist</a>'
+      - title: '<a href="https://sc24.conference-program.com/presentation/?id=pap594&sess=sess392" target="_blank">ACM/IEEE SC ’24 Best Student Paper Finalist</a>'
         # authors:
         #   - "German Physical Society"
         date: 2024
@@ -165,7 +165,7 @@ cv:
         # authors:
         #   - "German Physical Society"
         date: "From 2021"
-        awarder: "AAAI'24, WWW'22, ACSOS'21"
+        awarder: "AAAI ’24, WWW ’22, ACSOS ’21"
         # summary: Awarded for outstanding scientific achievement
 
     # Publications:
