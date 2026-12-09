@@ -30,9 +30,17 @@
   - firstname: ["Yifan"]
     url: https://scholar.google.com/citations?user=R0qcwAsAAAAJ&hl=en
 
+"xu":
+  - firstname: ["Kaiqiang"]
+    url: https://xukq.com/
+
 "hu":
   - firstname: ["Yitao"]
     url: https://flashserve.org/
+
+"chen":
+  - firstname: ["Chen"]
+    url: https://chenc10.github.io/
 
 "li":
   - firstname: ["Jian"]
