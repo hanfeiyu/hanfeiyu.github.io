@@ -160,9 +160,9 @@ ninja.data = [{
           description: "Infrastructure for continually self-improving agents",
           section: "Projects",handler: () => {
               window.location.href = "/projects/reef/";
-            },},{id: "projects-unipool",
-          title: 'Unipool',
-          description: "Efficient management of pre-provisioned resources for container platforms",
+            },},{id: "projects-azure-production-traces",
+          title: 'Azure Production Traces',
+          description: "Pod traces from Azure Kubernetes Service (AKS)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/unipool/";
             },},{id: "teachings-data-science-fundamentals",
