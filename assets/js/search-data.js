@@ -162,7 +162,7 @@ ninja.data = [{
               window.location.href = "/projects/reef/";
             },},{id: "projects-azure-production-traces",
           title: 'Azure Production Traces',
-          description: "Pod traces from Azure Kubernetes Service (AKS)",
+          description: "Azure Kubernetes Service (AKS) pod traces",
           section: "Projects",handler: () => {
               window.location.href = "/projects/unipool/";
             },},{id: "teachings-data-science-fundamentals",
